@@ -1,2 +1,3 @@
 # AWS-ClouidFormation-VPC-EC2
-AWS CloudFormation template to provision VPC, Subnet and EC2 instance using Infrastructure as code 
+This Project demonstrates Infrastructure as code using AWS Cloudformation.
+It Provisions a VPC,Subnet and EC2 instance automatically.
